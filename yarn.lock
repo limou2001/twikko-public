@@ -829,17 +829,18 @@
   integrity sha512-AX8NMAEXiNLEHKRnKDitkNxTzoz1Z+kOl6nOmfvbBfsRy95PEDJugagD5hM2/XkYoP8f77kEpCB0X6p+ZSRR2A==
 
 "@cloudbase/js-sdk@^3.3.10":
-  version "3.4.8"
-  resolved "https://registry.yarnpkg.com/@cloudbase/js-sdk/-/js-sdk-3.4.8.tgz#34f6e654134f1bad4a456fa511fa5070aef80127"
-  integrity sha512-WJoByPWZQzfCVrag5ReB61EhfJYTDQjm0qyIqTFx92dPPBkuTyrK8b0ZuqHTJRUP8UUtcHjip/z6W34zb3gFVg==
+  version "3.6.1"
+  resolved "https://registry.yarnpkg.com/@cloudbase/js-sdk/-/js-sdk-3.6.1.tgz#1da31a97225fe593edcaae8ee59baddf1f07e5f8"
+  integrity sha512-5RF2f0BKO8EDbU9+Tsjjk9TLIS31osXYD1tU2VWVSNnvojgNaDF4ubitEESPg7tdkqV6hstqWj1g15zwSGd0rA==
   dependencies:
     "@cloudbase/adapter-interface" "^0.7.1"
     "@cloudbase/adapter-wx_mp" "^1.3.1"
     "@cloudbase/wx-cloud-client-sdk" "^1.8.8"
     "@mattiasbuelens/web-streams-adapter" "^0.1.0"
-    bson "^7.1.1"
+    bson "^6.10.3"
     jwt-decode "^3.1.2"
     lodash "^4.17.21"
+    regenerator-runtime "^0.14.1"
     text-encoding-shim "^1.0.5"
     web-streams-polyfill "^4.0.0"
 
@@ -1904,10 +1905,10 @@ browserslist@^4.24.0, browserslist@^4.28.1:
     node-releases "^2.0.36"
     update-browserslist-db "^1.2.3"
 
-bson@^7.1.1:
-  version "7.2.0"
-  resolved "https://registry.npmmirror.com/bson/-/bson-7.2.0.tgz"
-  integrity sha512-YCEo7KjMlbNlyHhz7zAZNDpIpQbd+wOEHJYezv0nMYTn4x31eIUM2yomNNubclAt63dObUzKHWsBLJ9QcZNSnQ==
+bson@^6.10.3:
+  version "6.10.4"
+  resolved "https://registry.yarnpkg.com/bson/-/bson-6.10.4.tgz#d530733bb5bb16fb25c162e01a3344fab332fd2b"
+  integrity sha512-WIsKqkSC0ABoBJuT1LEX+2HEvNmNKKgnTAyd0fL8qzK4SH2i9NXg+t08YtdZp/V9IZ33cxe3iV4yM0qg8lMQng==
 
 buffer-from@^1.0.0:
   version "1.1.2"
@@ -4397,6 +4398,11 @@ regenerator-runtime@^0.11.0:
   version "0.11.1"
   resolved "https://registry.npmmirror.com/regenerator-runtime/-/regenerator-runtime-0.11.1.tgz"
   integrity sha512-MguG95oij0fC3QV3URf4V2SDYGJhJnJGqvIIgdECeODCT98wSWDAJ94SSuVpYQUoTcGUIL6L4yNB7j1DFFHSBg==
+
+regenerator-runtime@^0.14.1:
+  version "0.14.1"
+  resolved "https://registry.yarnpkg.com/regenerator-runtime/-/regenerator-runtime-0.14.1.tgz#356ade10263f685dda125100cd862c1db895327f"
+  integrity sha512-dYnhHh0nJoMfnkZs6GmmhFknAGRrLznOu5nc9ML+EJxGvrx6H7teuevqVqCuPcPK//3eDrrjQhehXVx9cnkGdw==
 
 regexp.prototype.flags@^1.5.3, regexp.prototype.flags@^1.5.4:
   version "1.5.4"
